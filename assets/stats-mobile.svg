@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="540" height="338" viewBox="0 0 540 338" font-family="Consolas, 'Liberation Mono', 'Courier New', monospace">
-<title>GitHub profile / 2026-12-26</title>
+<title>GitHub profile / 2026-12-25</title>
 <defs>
 <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#040811"/><stop offset=".65" stop-color="#10223d"/><stop offset="1" stop-color="#38255c"/></linearGradient>
 <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#0c2039"/><stop offset="1" stop-color="#040811"/></linearGradient>
@@ -21,16 +21,16 @@
 <path d="M276 120h220l12 12v76h-232Z" fill="#07121f" stroke="#164051" stroke-width="1.5"/>
 <path d="M276 133v-13h14 M496 120l12 12" fill="none" stroke="#34e5ff" stroke-width="2"/>
 <text x="292" y="148" fill="#96adc6" font-size="16" font-weight="400" text-anchor="start" letter-spacing="1">FOLLOWERS</text>
-<text x="291" y="189" fill="#34e5ff" font-size="35" font-weight="700" text-anchor="start" letter-spacing="0">36</text>
+<text x="291" y="189" fill="#34e5ff" font-size="35" font-weight="700" text-anchor="start" letter-spacing="0">32</text>
 <path d="M32 222h220l12 12v76h-232Z" fill="#07121f" stroke="#164051" stroke-width="1.5"/>
 <path d="M32 235v-13h14 M252 222l12 12" fill="none" stroke="#34e5ff" stroke-width="2"/>
 <text x="48" y="250" fill="#96adc6" font-size="16" font-weight="400" text-anchor="start" letter-spacing="1">FOLLOWING</text>
-<text x="47" y="291" fill="#34e5ff" font-size="35" font-weight="700" text-anchor="start" letter-spacing="0">59</text>
+<text x="47" y="291" fill="#34e5ff" font-size="35" font-weight="700" text-anchor="start" letter-spacing="0">45</text>
 <path d="M276 222h220l12 12v76h-232Z" fill="#07121f" stroke="#164051" stroke-width="1.5"/>
 <path d="M276 235v-13h14 M496 222l12 12" fill="none" stroke="#34e5ff" stroke-width="2"/>
 <text x="292" y="250" fill="#96adc6" font-size="16" font-weight="400" text-anchor="start" letter-spacing="1">STARRED BY ME</text>
 <text x="291" y="291" fill="#34e5ff" font-size="35" font-weight="700" text-anchor="start" letter-spacing="0">79</text>
-<text x="508" y="94" fill="#7997b0" font-size="16" font-weight="400" text-anchor="end" letter-spacing="0">2026-12-26</text>
+<text x="508" y="94" fill="#7997b0" font-size="16" font-weight="400" text-anchor="end" letter-spacing="0">2026-12-25</text>
 <path d="M1 1H539V337H1Z" fill="none" stroke="#164051" stroke-width="2"/>
 <path d="M1 23V1H24 M516 1H539V23 M1 315V337H24 M516 337H539V315" fill="none" stroke="#34e5ff" stroke-width="3"/>
 </svg>
