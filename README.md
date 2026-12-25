@@ -12,7 +12,7 @@
 <details>
 <summary><strong>~/notes</strong> &nbsp; How the shop and the code fit together</summary>
 
-### Konnichiwa 👋 I'm Ahmat
+### Konnichiwa 👋 I'm Framuja (amubacraft)
 
 I work on PCs, manage Linux systems and write web apps in Banjarmasin, Indonesia. I also go by **AmubaCraft**.
 
