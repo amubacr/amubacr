@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="86" viewBox="0 0 240 86" font-family="Consolas, 'Liberation Mono', 'Courier New', monospace">
+<title>Instagram</title>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#040811"/><stop offset=".65" stop-color="#10223d"/><stop offset="1" stop-color="#38255c"/></linearGradient>
+<linearGradient id="sea" x2="0" y2="1"><stop stop-color="#0c2039"/><stop offset="1" stop-color="#040811"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#1feaff" stop-opacity=".19"/><stop offset="1" stop-color="#1feaff" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#113141" stroke-width="1"/></pattern>
+</defs>
+<rect x="0" y="0" width="240" height="86" fill="#040811" opacity="1"/>
+<path d="M8 8h212l12 12v58h-224Z" fill="#07121f" stroke="#164051" stroke-width="1.5"/>
+<path d="M8 21v-13h14 M220 8l12 12" fill="none" stroke="#34e5ff" stroke-width="2"/>
+<g transform="translate(24 29) scale(.88)">
+<path d="M10 2H22Q30 2 30 10V22Q30 30 22 30H10Q2 30 2 22V10Q2 2 10 2Z M23 16A7 7 0 1 1 9 16A7 7 0 1 1 23 16 M24 7V10" fill="none" stroke="#34e5ff" stroke-width="3"/>
+</g>
+<text x="68" y="51" fill="#edf6ff" font-size="22" font-weight="700" text-anchor="start" letter-spacing="0">Instagram</text>
+<path d="M203 36h9v9 M212 36l-10 10" fill="none" stroke="#96adc6" stroke-width="2"/>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="726" viewBox="0 0 540 726" font-family="Consolas, 'Liberation Mono', 'Courier New', monospace">
+<title>Adil Komputer / web catalog and admin dashboard</title>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#040811"/><stop offset=".65" stop-color="#10223d"/><stop offset="1" stop-color="#38255c"/></linearGradient>
+<linearGradient id="sea" x2="0" y2="1"><stop stop-color="#0c2039"/><stop offset="1" stop-color="#040811"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#1feaff" stop-opacity=".19"/><stop offset="1" stop-color="#1feaff" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#113141" stroke-width="1"/></pattern>
+</defs>
+<rect x="0" y="0" width="540" height="726" fill="#040811" opacity="1"/>
+<text x="32" y="44" fill="#34e5ff" font-size="26" font-weight="700" text-anchor="start" letter-spacing="0">~/</text>
+<text x="64" y="44" fill="#edf6ff" font-size="26" font-weight="700" text-anchor="start" letter-spacing="0">featured-project</text>
+<text x="508" y="42" fill="#7997b0" font-size="16" font-weight="400" text-anchor="end" letter-spacing="1">// 03</text>
+<rect x="32" y="57" width="476" height="2" fill="#164051" opacity="1"/>
+<rect x="32" y="57" width="124" height="2" fill="#34e5ff" opacity="1"/>
+<text x="32" y="97" fill="#58f4ae" font-size="20" font-weight="700" text-anchor="start" letter-spacing="0">$</text>
+<text x="57" y="97" fill="#96adc6" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0">cd adil-komputer</text>
+<text x="32" y="151" fill="#edf6ff" font-size="36" font-weight="700" text-anchor="start" letter-spacing="1">ADIL KOMPUTER</text>
+<text x="32" y="193" fill="#c5d7e9" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">I built the web catalog and admin</text>
+<text x="32" y="221" fill="#c5d7e9" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">dashboard for our PC shop. Customers</text>
+<text x="32" y="249" fill="#c5d7e9" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">can check stock and order on WhatsApp.</text>
+<text x="32" y="277" fill="#c5d7e9" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">Staff can build PC bundles with prices</text>
+<text x="32" y="305" fill="#c5d7e9" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">and availability based on the parts.</text>
+<text x="32" y="344" fill="#34e5ff" font-size="20" font-weight="700" text-anchor="start" letter-spacing="0">adilkomp.com</text>
+<path d="M191 331h13v13 M204 331l-13 13" fill="none" stroke="#34e5ff" stroke-width="2.5"/>
+<path d="M32 371h138.66666666666666l12 12v74h-150.66666666666666Z" fill="#07121f" stroke="#164051" stroke-width="1.5"/>
+<path d="M32 384v-13h14 M170.66666666666666 371l12 12" fill="none" stroke="#34e5ff" stroke-width="2"/>
+<text x="45" y="410" fill="#34e5ff" font-size="32" font-weight="700" text-anchor="start" letter-spacing="0">6h</text>
+<text x="45" y="438" fill="#96adc6" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0">KLEDO SYNC</text>
+<path d="M194.66666666666666 371h138.66666666666666l12 12v74h-150.66666666666666Z" fill="#07121f" stroke="#164051" stroke-width="1.5"/>
+<path d="M194.66666666666666 384v-13h14 M333.3333333333333 371l12 12" fill="none" stroke="#34e5ff" stroke-width="2"/>
+<text x="207.66666666666666" y="410" fill="#b395ff" font-size="32" font-weight="700" text-anchor="start" letter-spacing="0">251</text>
+<text x="207.66666666666666" y="438" fill="#96adc6" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0">TEST CASES</text>
+<path d="M357.3333333333333 371h138.66666666666666l12 12v74h-150.66666666666666Z" fill="#07121f" stroke="#164051" stroke-width="1.5"/>
+<path d="M357.3333333333333 384v-13h14 M496 371l12 12" fill="none" stroke="#34e5ff" stroke-width="2"/>
+<text x="370.3333333333333" y="410" fill="#58f4ae" font-size="32" font-weight="700" text-anchor="start" letter-spacing="0">2</text>
+<text x="370.3333333333333" y="438" fill="#96adc6" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0">ENVIRONMENTS</text>
+<text x="32" y="492" fill="#96adc6" font-size="16" font-weight="700" text-anchor="start" letter-spacing="1">TEST SUITE</text>
+<text x="508" y="492" fill="#7997b0" font-size="16" font-weight="400" text-anchor="end" letter-spacing="0">125 + 120 + 6</text>
+<rect x="32" y="507" width="235" height="10" fill="#34e5ff" opacity="1"/>
+<rect x="269" y="507" width="226" height="10" fill="#b395ff" opacity="1"/>
+<rect x="497" y="507" width="9" height="10" fill="#58f4ae" opacity="1"/>
+<rect x="32" y="537" width="10" height="10" fill="#34e5ff" opacity="1"/>
+<text x="50" y="548" fill="#edf6ff" font-size="16" font-weight="400" text-anchor="start" letter-spacing="0">Categories 125</text>
+<rect x="209" y="537" width="10" height="10" fill="#b395ff" opacity="1"/>
+<text x="227" y="548" fill="#edf6ff" font-size="16" font-weight="400" text-anchor="start" letter-spacing="0">API 120</text>
+<rect x="348" y="537" width="10" height="10" fill="#58f4ae" opacity="1"/>
+<text x="366" y="548" fill="#edf6ff" font-size="16" font-weight="400" text-anchor="start" letter-spacing="0">WhatsApp 6</text>
+<text x="32" y="596" fill="#96adc6" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">React · Vite · Node.js · Express</text>
+<text x="32" y="625" fill="#96adc6" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">PostgreSQL · Docker · Proxmox VE</text>
+<text x="32" y="654" fill="#96adc6" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">Cloudflare R2 · GitHub Actions</text>
+<text x="32" y="683" fill="#96adc6" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">Beta &amp; production · Auto rollback</text>
+<path d="M1 1H539V725H1Z" fill="none" stroke="#164051" stroke-width="2"/>
+<path d="M1 23V1H24 M516 1H539V23 M1 703V725H24 M516 725H539V703" fill="none" stroke="#34e5ff" stroke-width="3"/>
+</svg>

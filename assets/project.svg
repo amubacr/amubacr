@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="568" viewBox="0 0 960 568" font-family="Consolas, 'Liberation Mono', 'Courier New', monospace">
+<title>Adil Komputer / web catalog and admin dashboard</title>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#040811"/><stop offset=".65" stop-color="#10223d"/><stop offset="1" stop-color="#38255c"/></linearGradient>
+<linearGradient id="sea" x2="0" y2="1"><stop stop-color="#0c2039"/><stop offset="1" stop-color="#040811"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#1feaff" stop-opacity=".19"/><stop offset="1" stop-color="#1feaff" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#113141" stroke-width="1"/></pattern>
+</defs>
+<rect x="0" y="0" width="960" height="568" fill="#040811" opacity="1"/>
+<text x="32" y="44" fill="#34e5ff" font-size="26" font-weight="700" text-anchor="start" letter-spacing="0">~/</text>
+<text x="64" y="44" fill="#edf6ff" font-size="26" font-weight="700" text-anchor="start" letter-spacing="0">featured-project</text>
+<text x="928" y="42" fill="#7997b0" font-size="16" font-weight="400" text-anchor="end" letter-spacing="1">// 03</text>
+<rect x="32" y="57" width="896" height="2" fill="#164051" opacity="1"/>
+<rect x="32" y="57" width="124" height="2" fill="#34e5ff" opacity="1"/>
+<text x="32" y="97" fill="#58f4ae" font-size="20" font-weight="700" text-anchor="start" letter-spacing="0">$</text>
+<text x="57" y="97" fill="#96adc6" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0">cd adil-komputer</text>
+<text x="32" y="151" fill="#edf6ff" font-size="42" font-weight="700" text-anchor="start" letter-spacing="1">ADIL KOMPUTER</text>
+<text x="898" y="150" fill="#34e5ff" font-size="22" font-weight="700" text-anchor="end" letter-spacing="0">adilkomp.com</text>
+<path d="M912 137h13v13 M925 137l-13 13" fill="none" stroke="#34e5ff" stroke-width="2.5"/>
+<text x="32" y="193" fill="#c5d7e9" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">I built the web catalog and admin dashboard for our PC shop. Customers</text>
+<text x="32" y="221" fill="#c5d7e9" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">can check stock and order on WhatsApp. Staff can build PC bundles with</text>
+<text x="32" y="249" fill="#c5d7e9" font-size="20" font-weight="400" text-anchor="start" letter-spacing="0">prices and availability calculated from the individual parts.</text>
+<path d="M32 283h278.6666666666667l12 12v74h-290.6666666666667Z" fill="#07121f" stroke="#164051" stroke-width="1.5"/>
+<path d="M32 296v-13h14 M310.6666666666667 283l12 12" fill="none" stroke="#34e5ff" stroke-width="2"/>
+<text x="45" y="322" fill="#34e5ff" font-size="32" font-weight="700" text-anchor="start" letter-spacing="0">6h</text>
+<text x="45" y="350" fill="#96adc6" font-size="17" font-weight="400" text-anchor="start" letter-spacing="0">KLEDO SYNC</text>
+<path d="M334.6666666666667 283h278.6666666666667l12 12v74h-290.6666666666667Z" fill="#07121f" stroke="#164051" stroke-width="1.5"/>
+<path d="M334.6666666666667 296v-13h14 M613.3333333333334 283l12 12" fill="none" stroke="#34e5ff" stroke-width="2"/>
+<text x="347.6666666666667" y="322" fill="#b395ff" font-size="32" font-weight="700" text-anchor="start" letter-spacing="0">251</text>
+<text x="347.6666666666667" y="350" fill="#96adc6" font-size="17" font-weight="400" text-anchor="start" letter-spacing="0">TEST CASES</text>
+<path d="M637.3333333333334 283h278.6666666666667l12 12v74h-290.6666666666667Z" fill="#07121f" stroke="#164051" stroke-width="1.5"/>
+<path d="M637.3333333333334 296v-13h14 M916 283l12 12" fill="none" stroke="#34e5ff" stroke-width="2"/>
+<text x="650.3333333333334" y="322" fill="#58f4ae" font-size="32" font-weight="700" text-anchor="start" letter-spacing="0">2</text>
+<text x="650.3333333333334" y="350" fill="#96adc6" font-size="17" font-weight="400" text-anchor="start" letter-spacing="0">ENVIRONMENTS</text>
+<text x="32" y="404" fill="#96adc6" font-size="16" font-weight="700" text-anchor="start" letter-spacing="1">TEST SUITE</text>
+<text x="928" y="404" fill="#7997b0" font-size="16" font-weight="400" text-anchor="end" letter-spacing="0">125 + 120 + 6</text>
+<rect x="32" y="419" width="444" height="10" fill="#34e5ff" opacity="1"/>
+<rect x="478" y="419" width="426" height="10" fill="#b395ff" opacity="1"/>
+<rect x="906" y="419" width="19" height="10" fill="#58f4ae" opacity="1"/>
+<rect x="32" y="449" width="10" height="10" fill="#34e5ff" opacity="1"/>
+<text x="50" y="460" fill="#edf6ff" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0">Product categories 125</text>
+<rect x="347" y="449" width="10" height="10" fill="#b395ff" opacity="1"/>
+<text x="365" y="460" fill="#edf6ff" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0">Server API 120</text>
+<rect x="623" y="449" width="10" height="10" fill="#58f4ae" opacity="1"/>
+<text x="641" y="460" fill="#edf6ff" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0">WhatsApp templates 6</text>
+<text x="32" y="508" fill="#96adc6" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0">React · Vite · Node.js · Express · PostgreSQL · Docker · Proxmox VE</text>
+<text x="32" y="537" fill="#96adc6" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0">Cloudflare R2 · GitHub Actions · Beta &amp; production with automatic rollback</text>
+<path d="M1 1H959V567H1Z" fill="none" stroke="#164051" stroke-width="2"/>
+<path d="M1 23V1H24 M936 1H959V23 M1 545V567H24 M936 567H959V545" fill="none" stroke="#34e5ff" stroke-width="3"/>
+</svg>
